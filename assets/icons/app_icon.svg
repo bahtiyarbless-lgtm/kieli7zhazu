@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E3A5F"/>
+      <stop offset="100%" style="stop-color:#0D1F33"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8D078"/>
+      <stop offset="100%" style="stop-color:#D4AF37"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="512" height="512" rx="102" fill="url(#bgGrad)"/>
+  
+  <!-- Book base -->
+  <path d="M128 120 L256 90 L384 120 L384 380 L256 410 L128 380 Z" 
+        fill="#FFFFFF" fill-opacity="0.95"/>
+  
+  <!-- Book spine shadow -->
+  <path d="M256 90 L256 410" stroke="#1E3A5F" stroke-width="3" stroke-opacity="0.2"/>
+  
+  <!-- Left page lines -->
+  <g stroke="#1E3A5F" stroke-opacity="0.15" stroke-width="2">
+    <line x1="150" y1="150" x2="240" y2="140"/>
+    <line x1="150" y1="180" x2="240" y2="170"/>
+    <line x1="150" y1="210" x2="240" y2="200"/>
+    <line x1="150" y1="240" x2="240" y2="230"/>
+    <line x1="150" y1="270" x2="240" y2="260"/>
+    <line x1="150" y1="300" x2="240" y2="290"/>
+    <line x1="150" y1="330" x2="240" y2="320"/>
+  </g>
+  
+  <!-- Right page lines -->
+  <g stroke="#1E3A5F" stroke-opacity="0.15" stroke-width="2">
+    <line x1="272" y1="140" x2="362" y2="150"/>
+    <line x1="272" y1="170" x2="362" y2="180"/>
+    <line x1="272" y1="200" x2="362" y2="210"/>
+    <line x1="272" y1="230" x2="362" y2="240"/>
+    <line x1="272" y1="260" x2="362" y2="270"/>
+    <line x1="272" y1="290" x2="362" y2="300"/>
+    <line x1="272" y1="320" x2="362" y2="330"/>
+  </g>
+  
+  <!-- Cross symbol -->
+  <g fill="url(#goldGrad)">
+    <rect x="248" y="155" width="16" height="70" rx="3"/>
+    <rect x="228" y="175" width="56" height="16" rx="3"/>
+  </g>
+  
+  <!-- Decorative corners -->
+  <g fill="url(#goldGrad)" fill-opacity="0.8">
+    <!-- Top left -->
+    <path d="M128 120 L148 115 L148 140 L128 145 Z"/>
+    <!-- Top right -->
+    <path d="M384 120 L364 115 L364 140 L384 145 Z"/>
+    <!-- Bottom left -->
+    <path d="M128 380 L148 385 L148 360 L128 355 Z"/>
+    <!-- Bottom right -->
+    <path d="M384 380 L364 385 L364 360 L384 355 Z"/>
+  </g>
+  
+  <!-- Ribbon bookmark -->
+  <path d="M300 90 L300 140 L315 125 L330 140 L330 90" 
+        fill="#C41E3A" fill-opacity="0.9"/>
+</svg>
